@@ -211,13 +211,21 @@ ul.inbundle { list-style: none; margin: 0; padding: 0; }
 .namefeat .feature .info { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
 .namefeat .feature .info h3 { font-size: clamp(26px, 3.2vw, 38px); }
 .namefeat .feature .info .small { font-size: 16px; color: var(--ink-2); max-width: 36em; }
-.namefeat .opts { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.namefeat .feature .info .opts { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: 10px; width: 100%; }
 .namefeat .swatch { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; font-size: 14px; background: #fff; border: 1.5px solid var(--line); border-radius: 999px; padding: 6px 12px; }
 .namefeat .swatch i { width: 15px; height: 15px; border-radius: 50%; display: inline-block; }
 .namefeat .swatch i.blue { background: #2f9ae0; }
 .namefeat .swatch i.pink { background: #e23aa0; }
 .namefeat .feature .btn { align-self: stretch; text-align: center; }
 @media (max-width: 760px) { .namefeat .feature { grid-template-columns: minmax(0, 1fr); } .namefeat .feature .pic { aspect-ratio: 4 / 3; } }
+
+/* UGC reels near the footer */
+.ugc { background: #0e1726; }
+.ugc .sec-head h2 { color: #fff; }
+.ugc .sec-head .sub { color: rgba(255,255,255,.72); }
+.ugc .reels { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-top: 6px; }
+.ugc .reel { position: relative; width: 300px; max-width: 78vw; aspect-ratio: 9 / 16; border-radius: 20px; overflow: hidden; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.ugc .reel video { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* How it works */
 .how-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; list-style: none; padding: 0; margin: 0; }
@@ -604,6 +612,19 @@ ul.inbundle { list-style: none; margin: 0; padding: 0; }
       </div>
     </div>
   </section>
+  <section class="section ugc" id="ugc" aria-labelledby="ugc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="ugc-title">See them in action</h2>
+        <span class="sub">Straight from our socials</span>
+      </div>
+      <div class="reels">
+        <div class="reel"><video src="assets/ugc-1.mp4" poster="assets/ugc-1-poster.jpg" muted loop autoplay playsinline preload="metadata"></video></div>
+        <div class="reel"><video src="assets/ugc-2.mp4" poster="assets/ugc-2-poster.jpg" muted loop autoplay playsinline preload="metadata"></video></div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="foot">
